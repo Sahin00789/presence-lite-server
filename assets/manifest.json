@@ -1,0 +1,26 @@
+{
+  "version": "2026.12.03",
+  "status": "ready",
+  "assets": [
+    {
+      "id": "face_detection_yunet",
+      "version": "2026may",
+      "url": "https://huggingface.co/arman00789/presence-assets/resolve/e193b3a092e54fba8faade3034ed4465f1ed3527/models/face_detection_yunet.onnx",
+      "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+      "fileSize": 229738,
+      "required": true,
+      "dependencies": []
+    },
+    {
+      "id": "face_recognition_sface",
+      "version": "2021dec",
+      "url": "https://huggingface.co/arman00789/presence-assets/resolve/e193b3a092e54fba8faade3034ed4465f1ed3527/models/face_recognition_sface.onnx",
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+      "fileSize": 38696353,
+      "required": true,
+      "dependencies": [
+        "face_detection_yunet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796224808910,
+      "tag": "0000_little_carnage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796225325775,
+      "tag": "0001_majestic_magdalene",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796227953208,
+      "tag": "0002_hard_frightful_four",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796228144168,
+      "tag": "0003_young_black_bird",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796353249353,
+      "tag": "0004_add_employee_unwork_pay",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796356782698,
+      "tag": "0005_thin_catseye",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796360270144,
+      "tag": "0006_lonely_jasper_sitwell",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796360520256,
+      "tag": "0007_real_ben_urich",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796361126018,
+      "tag": "0008_fantastic_screwball",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796471246570,
+      "tag": "0009_abandoned_joseph",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796613241063,
+      "tag": "0010_chunky_deathbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796626053047,
+      "tag": "0011_rename_shift_terms",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796626404176,
+      "tag": "0012_backfill_shift_durations",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796628333997,
+      "tag": "0013_same_day_shift_durations",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796630000000,
+      "tag": "0014_drop_unused_audit_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1796630001000,
+      "tag": "0015_auth_session_storage_minimization",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1796630002000,
+      "tag": "0016_drop_biometric_consents",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1796630003000,
+      "tag": "0017_challenge_consume_cleanup",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1796630004000,
+      "tag": "0018_auth_session_devices",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1796664624005,
+      "tag": "0019_zero_value_earning_entries",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1796676333029,
+      "tag": "0020_add_employee_gender",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1796876742468,
+      "tag": "0021_peaceful_lucky_pierre",
+      "breakpoints": true
+    }
+  ]
+}

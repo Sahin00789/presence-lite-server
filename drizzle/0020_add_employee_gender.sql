@@ -1,0 +1,1 @@
+ALTER TABLE "employee_profiles" ADD COLUMN "gender" varchar(24);--> statement-breakpoint
